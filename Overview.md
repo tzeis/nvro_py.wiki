@@ -5,5 +5,5 @@ Structure of this Wiki:
    - main.py
    - mainwindow.ui and mainwindow.py
    - Device files
-    - Signal Generator
-    - Readout Device
+     - Signal Generator
+     - Readout Device
