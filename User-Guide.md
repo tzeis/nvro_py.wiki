@@ -1,5 +1,5 @@
-#UI Overview
+# UI Overview
 
-#Connecting Devices
+# Connecting Devices
 
-#Using the Signal Generator
+# Using the Signal Generator
